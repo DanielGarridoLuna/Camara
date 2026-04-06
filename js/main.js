@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', function() {
     
 
     
-    // ==================== VALIDACIÓN DE FORMULARIO ====================
+    // ==================== FORMULARIO CON ENVÍO A FORMSPREE ====================
     const form = document.getElementById('contactForm');
     const formMessage = document.getElementById('formMessage');
     
@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', function() {
             formMessage.innerHTML = '';
             formMessage.className = 'form-message';
             
-            // Validar campos
+            // Obtener campos
             const name = document.getElementById('name');
             const email = document.getElementById('email');
             const phone = document.getElementById('phone');
@@ -94,6 +94,7 @@ document.addEventListener('DOMContentLoaded', function() {
             let isValid = true;
             let errorMsg = '';
             
+            // Validar nombre
             if (!name.value.trim()) {
                 isValid = false;
                 errorMsg += '• Nombre completo es obligatorio<br>';
@@ -102,6 +103,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 name.style.borderColor = '#ddd';
             }
             
+            // Validar email
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
             if (!email.value.trim() || !emailRegex.test(email.value)) {
                 isValid = false;
@@ -111,8 +113,9 @@ document.addEventListener('DOMContentLoaded', function() {
                 email.style.borderColor = '#ddd';
             }
             
-            const phoneRegex = /^[0-9]{10,}$/;
-            if (!phone.value.trim() || !phoneRegex.test(phone.value.replace(/[^0-9]/g, ''))) {
+            // Validar teléfono (10 dígitos mínimo)
+            const phoneClean = phone.value.replace(/[^0-9]/g, '');
+            if (!phoneClean || phoneClean.length < 10) {
                 isValid = false;
                 errorMsg += '• Teléfono debe tener al menos 10 dígitos<br>';
                 phone.style.borderColor = '#e74c3c';
@@ -120,6 +123,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 phone.style.borderColor = '#ddd';
             }
             
+            // Validar negocio
             if (!business.value.trim()) {
                 isValid = false;
                 errorMsg += '• Nombre del negocio es obligatorio<br>';
@@ -128,16 +132,22 @@ document.addEventListener('DOMContentLoaded', function() {
                 business.style.borderColor = '#ddd';
             }
             
+            // Si no es válido, mostrar error
             if (!isValid) {
                 formMessage.innerHTML = `<strong>Por favor corrige:</strong><br>${errorMsg}`;
                 formMessage.classList.add('error');
                 return;
             }
             
-            // Si es válido, enviar a Formspree (o donde tengas configurado)
-            // IMPORTANTE: Cambia la action del formulario por tu endpoint de Formspree
+            // Mostrar estado de carga
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '⏳ Enviando...';
+            submitBtn.disabled = true;
+            
             try {
                 const formData = new FormData(form);
+                
                 const response = await fetch(form.action, {
                     method: 'POST',
                     body: formData,
@@ -147,15 +157,31 @@ document.addEventListener('DOMContentLoaded', function() {
                 });
                 
                 if (response.ok) {
-                    formMessage.innerHTML = '✅ ¡Gracias! En las próximas 24 horas un asesor te contactará.';
+                    // Éxito
+                    formMessage.innerHTML = '✅ ¡Gracias por tu interés! En las próximas 24 horas un asesor se pondrá en contacto contigo.';
                     formMessage.classList.add('success');
                     form.reset();
+                    
+                    // Opcional: enviar a Google Analytics o similar
+                    if (typeof gtag !== 'undefined') {
+                        gtag('event', 'conversion', {'send_to': 'AW-CANACO/form_afiliacion'});
+                    }
                 } else {
-                    throw new Error('Error en el envío');
+                    const data = await response.json();
+                    if (data.errors) {
+                        errorMsg = data.errors.map(error => error.message).join(', ');
+                        throw new Error(errorMsg);
+                    } else {
+                        throw new Error('Error en el envío');
+                    }
                 }
             } catch (error) {
-                formMessage.innerHTML = '❌ Hubo un error. Por favor intenta de nuevo o llama al 771 489 0730.';
+                formMessage.innerHTML = `❌ Hubo un error: ${error.message}. Por favor intenta de nuevo o llámanos al 771 489 0730.`;
                 formMessage.classList.add('error');
+            } finally {
+                // Restaurar botón
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
             }
         });
     }

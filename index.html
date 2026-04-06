@@ -356,11 +356,16 @@
         </div>
     </div>
 
-    <!-- ==================== FORMULARIO DE CONTACTO / AFILIACIÓN ==================== -->
+    <!-- ==================== FORMULARIO DE AFILIACIÓN ==================== -->
     <section class="contact" id="formulario-afiliacion">
         <div class="container">
             <h2 class="section-title">Solicita tu afiliación</h2>
-            <form id="contactForm" action="https://formspree.io/f/TU-ID-AQUI" method="POST">
+            
+            <form id="contactForm" action="https://formspree.io/f/xqegnavb" method="POST">
+                <!-- Campos ocultos opcionales pero útiles -->
+                <input type="hidden" name="_subject" value="Nueva solicitud de afiliación CANACO">
+                <input type="hidden" name="_replyto" value="email">
+                
                 <div class="form-row">
                     <div class="form-group">
                         <label for="name">Nombre completo *</label>
@@ -371,6 +376,7 @@
                         <input type="email" id="email" name="email" required>
                     </div>
                 </div>
+                
                 <div class="form-row">
                     <div class="form-group">
                         <label for="phone">Teléfono *</label>
@@ -381,18 +387,21 @@
                         <input type="text" id="business" name="business" required>
                     </div>
                 </div>
+                
                 <div class="form-group">
                     <label for="package">Paquete de interés</label>
                     <select id="package" name="package">
-                        <option value="Básico">Básico ($600)</option>
-                        <option value="Intermedio">Intermedio ($1,500)</option>
-                        <option value="Premier">Premier ($2,500)</option>
+                        <option value="Básico">Básico ($600 anual)</option>
+                        <option value="Intermedio">Intermedio ($1,500 anual)</option>
+                        <option value="Premier">Premier ($2,500 anual)</option>
                     </select>
                 </div>
+                
                 <div class="form-group">
                     <label for="message">Mensaje o duda (opcional)</label>
                     <textarea id="message" name="message" rows="3"></textarea>
                 </div>
+                
                 <button type="submit" class="btn-primary btn-submit">Enviar solicitud</button>
                 <div id="formMessage" class="form-message"></div>
             </form>
