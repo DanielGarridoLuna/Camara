@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description"
+        content="Cámara Nacional de Comercio, Servicios y Turismo de Pachuca - Afíliate hoy y haz crecer tu negocio">
+    <title>CANACO SERVYTUR Pachuca | Cámara de Comercio</title>
+
+    <!-- Swiper.js CSS (para el carrusel) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Tu CSS personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Fuente moderna (opcional pero mejora diseño) -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="assets/logo-canaco-horizontal.svg" alt="Logo CANACO Pachuca" class="logo-img"
+                        onerror="this.src='https://placehold.co/150x150?text=Logo'">
+                </a>
+
+
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#paquetes">Paquetes</a></li>
+                    <li><a href="#noticias">Noticias</a></li>
+                    <li><a href="#footer-contacto">Contacto</a></li>
+                </ul>
+                <div class="nav-social">
+                    <a target="_blank" href="https://www.facebook.com/CamaraComercioPachuca" aria-label="Facebook"><img
+                            src="assets/fb.svg" width="25" alt=""></a>
+                    <a target="_blank"
+                        href="https://www.instagram.com/canaco.pachuca.oficial/?utm_source=ig_web_button_share_sheet"
+                        aria-label="Instagram"><img src="assets/insta.svg" width="25" alt=""></a>
+                    <a target="_blank" href="https://www.tiktok.com/@canaco.pachuca.oficial" aria-label="Tiktok"><img
+                            src="assets/tiktok.svg" width="25" alt=""></a>
+                </div>
+                <a href="#formulario-afiliacion" class="btn-cta-header">Afíliame ahora</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== CARRUSEL (HERO) ==================== -->
+    <section class="hero" id="inicio">
+        <div class="swiper heroSwiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1600&h=600&fit=crop"
+                        alt="Comercio local" class="slide-bg">
+                    <div class="slide-content">
+                        <h1>Impulsa tu negocio con CANACO</h1>
+                        <p>Más de 100 años fortaleciendo el comercio, servicios y turismo en Hidalgo</p>
+                        <a href="#paquetes" class="btn-primary">Conoce los paquetes</a>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1600&h=600&fit=crop"
+                        alt="Capacitaciones" class="slide-bg">
+                    <div class="slide-content">
+                        <h2>Capacitaciones gratuitas</h2>
+                        <p>Formación continua para tu equipo y para ti</p>
+                        <a href="#servicios" class="btn-secondary">Ver servicios</a>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <img src="https://images.pexels.com/photos/3184416/pexels-photo-3184416.jpeg?auto=compress&cs=tinysrgb&w=1600&h=600&fit=crop"
+                        alt="Networking empresarial" class="slide-bg">
+                    <div class="slide-content">
+                        <h2>Conecta con líderes del sector</h2>
+                        <p>Eventos de networking y vinculación empresarial</p>
+                        <a href="#paquetes" class="btn-primary">Afíliate hoy</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- ==================== BENEFICIOS RÁPIDOS ==================== -->
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">¿Por qué CANACO?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🏛️</div>
+                    <h3>100+ años</h3>
+                    <p>De historia y experiencia en el desarrollo económico regional</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📍</div>
+                    <h3>+60 municipios</h3>
+                    <p>Cobertura en la mayoría del estado de Hidalgo</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤝</div>
+                    <h3>+25 vicepresidencias</h3>
+                    <p>Especializadas en comercio, turismo, tecnología y más</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- ==================== SERVICIOS ==================== -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <h2 class="section-title">Servicios integrales</h2>
+            <div class="services-grid">
+                <div class="service-item">🎬 Producción de videos</div>
+                <div class="service-item">📢 Difusión en medios</div>
+                <div class="service-item">🌍 Asesoría en comercio exterior</div>
+                <div class="service-item">📚 Capacitaciones gratuitas</div>
+                <div class="service-item">🏢 Renta de espacios</div>
+                <div class="service-item">🤝 Eventos de networking</div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== SIEM - SISTEMA DE INFORMACIÓN EMPRESARIAL ==================== -->
+    <section class="siem">
+        <div class="container">
+            <div class="siem-content">
+                <div class="siem-text">
+                    <div class="siem-badge">Autorizados por el Gobierno de México</div>
+                    <h2 class="section-title">Sistema de Información Empresarial Mexicano</h2>
+                    <h3>¿Qué es el SIEM?</h3>
+                    <p>Es un instrumento del estado mexicano con el propósito de captar, integrar, procesar y
+                        suministrar información oportuna y confiable sobre las características y ubicación de los
+                        establecimientos de comercio, servicios, turismo e industria en el país, que permitan un mejor
+                        desempeño y promoción de las actividades empresariales.</p>
+
+                    <div class="siem-features">
+                        <div class="siem-feature">
+                            <span class="siem-icon">✅</span>
+                            <span><strong>Autorizados para cobrar SIEM.</strong> Somos una cámara facultada para hacer
+                                el cobro del SIEM.</span>
+                        </div>
+                        <div class="siem-feature">
+                            <span class="siem-icon">📢</span>
+                            <span><strong>Promoción de productos/servicios.</strong> Somos una cámara facultada para
+                                hacer el cobro del SIEM.</span>
+                        </div>
+                        <div class="siem-feature">
+                            <span class="siem-icon">🔍</span>
+                            <span><strong>Información sobre proveedores.</strong> Información sobre proveedores de los
+                                productos que su negocio requiere.</span>
+                        </div>
+                        <div class="siem-feature">
+                            <span class="siem-icon">📂</span>
+                            <span><strong>Directorios empresariales.</strong> Directorios empresariales, sectoriales de
+                                servicios nacionales e internacionales.</span>
+                        </div>
+                    </div>
+
+                    <a href="#contacto" class="btn-primary btn-siem">Regístrate hoy al SIEM</a>
+                </div>
+                <div class="siem-image">
+                    <img src="https://images.pexels.com/photos/3184297/pexels-photo-3184297.jpeg?auto=compress&cs=tinysrgb&w=600&h=500&fit=crop"
+                        alt="SIEM - Sistema de Información Empresarial Mexicano"
+                        onerror="this.src='https://placehold.co/600x500?text=SIEM'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== PAQUETES DE AFILIACIÓN ==================== -->
+    <section class="packages" id="paquetes">
+        <div class="container">
+            <h2 class="section-title">Planes diseñados para ti</h2>
+            <div class="packages-grid">
+                <!-- Básico -->
+                <div class="package-card">
+                    <h3>Básico</h3>
+                    <div class="price">$600 <span>/ anual</span></div>
+                    <ul class="package-features">
+                        <li>✓ Asesorías</li>
+                        <li>✓ Cursos y capacitaciones sin costo</li>
+                        <li>✓ 3 publicaciones en redes sociales al año</li>
+                    </ul>
+                    <a href="#formulario-afiliacion" class="btn-outline">Solicitar</a>
+                </div>
+                <!-- Intermedio -->
+                <div class="package-card featured">
+                    <div class="badge">Más popular</div>
+                    <h3>Intermedio</h3>
+                    <div class="price">$1,500 <span>/ anual</span></div>
+                    <ul class="package-features">
+                        <li>✓ Todo el paquete Básico</li>
+                        <li>✓ 6 publicaciones en redes</li>
+                        <li>✓ 3 videos publicitarios</li>
+                        <li>✓ Bolsa de trabajo</li>
+                        <li>✓ Certificaciones preferenciales</li>
+                    </ul>
+                    <a href="#formulario-afiliacion" class="btn-primary">Solicitar</a>
+
+                </div>
+                <!-- Premier -->
+                <div class="package-card">
+                    <h3>Premier</h3>
+                    <div class="price">$2,500 <span>/ anual</span></div>
+                    <ul class="package-features">
+                        <li>✓ Todo el paquete Intermedio</li>
+                        <li>✓ Publicación mensual en redes</li>
+                        <li>✓ 6 videos publicitarios</li>
+                        <li>✓ Vinculación con gremios</li>
+                        <li>✓ Vinculación a todas las cámaras de la República</li>
+                    </ul>
+                    <a href="#formulario-afiliacion" class="btn-outline">Solicitar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== NOTICIAS (formato atractivo) ==================== -->
+    <section class="news" id="noticias">
+        <div class="container">
+            <h2 class="section-title">Noticias Relevantes</h2>
+            <div class="news-grid">
+
+                <!-- Noticia 1 -->
+                <article class="news-card">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+                            alt="CANACO celebra 108 años" class="news-img">
+                        <span class="news-category">Evento</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-date">📅 15 Marzo 2025</div>
+                        <h3 class="news-title">CANACO celebra 108 años de historia</h3>
+                        <p class="news-excerpt">Un siglo impulsando el comercio, servicios y turismo en Hidalgo. Evento
+                            conmemorativo con autoridades locales y reconocimiento a empresas afiliadas.</p>
+                        <a href="#" class="news-link" data-noticia="1">Leer noticia completa →</a>
+                    </div>
+                </article>
+
+                <!-- Noticia 2 -->
+                <article class="news-card">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+                            alt="Convenio con universidades" class="news-img">
+                        <span class="news-category">Convenio</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-date">📅 10 Marzo 2025</div>
+                        <h3 class="news-title">Nuevo convenio con universidades</h3>
+                        <p class="news-excerpt">Alianza estratégica para ofrecer prácticas profesionales y capacitación
+                            continua a empresarios afiliados.</p>
+                        <a href="#" class="news-link" data-noticia="2">Leer noticia completa →</a>
+                    </div>
+                </article>
+
+                <!-- Noticia 3 -->
+                <article class="news-card">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.pexels.com/photos/3184416/pexels-photo-3184416.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+                            alt="Capacitación Comercio Digital" class="news-img">
+                        <span class="news-category">Capacitación</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-date">📅 5 Marzo 2025</div>
+                        <h3 class="news-title">Capacitación gratuita: Comercio Digital</h3>
+                        <p class="news-excerpt">Aprende a vender en línea. Cupo limitado para afiliados. Taller práctico
+                            con expertos.</p>
+                        <a href="#" class="news-link" data-noticia="3">Leer noticia completa →</a>
+                    </div>
+                </article>
+
+                <!-- Noticia 4 -->
+                <article class="news-card">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.pexels.com/photos/3184419/pexels-photo-3184419.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+                            alt="Misión comercial Texas" class="news-img">
+                        <span class="news-category">Comercio exterior</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-date">📅 25 Febrero 2025</div>
+                        <h3 class="news-title">Misión comercial a Estados Unidos</h3>
+                        <p class="news-excerpt">Empresarios hidalguenses logran acuerdos por más de 2 millones de
+                            dólares en Texas.</p>
+                        <a href="#" class="news-link" data-noticia="4">Leer noticia completa →</a>
+                    </div>
+                </article>
+
+                <!-- Noticia 5 -->
+                <article class="news-card">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+                            alt="Reconocimiento a empresas" class="news-img">
+                        <span class="news-category">Premios</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-date">📅 18 Febrero 2025</div>
+                        <h3 class="news-title">Reconocimiento a empresas afiliadas</h3>
+                        <p class="news-excerpt">25 negocios reciben el distintivo "Empresa Socialmente Responsable
+                            CANACO 2025".</p>
+                        <a href="#" class="news-link" data-noticia="5">Leer noticia completa →</a>
+                    </div>
+                </article>
+
+                <!-- Noticia 6 -->
+                <article class="news-card">
+                    <div class="news-img-wrapper">
+                        <img src="https://images.pexels.com/photos/3184417/pexels-photo-3184417.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop"
+                            alt="Asesoría legal" class="news-img">
+                        <span class="news-category">Nuevo servicio</span>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-date">📅 10 Febrero 2025</div>
+                        <h3 class="news-title">Nuevos servicios de asesoría legal</h3>
+                        <p class="news-excerpt">Apoyo gratuito en comercio exterior, propiedad intelectual y
+                            cumplimiento fiscal para afiliados.</p>
+                        <a href="#" class="news-link" data-noticia="6">Leer noticia completa →</a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MODAL PARA NOTICIAS COMPLETAS ==================== -->
+    <div id="newsModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- ==================== FORMULARIO DE CONTACTO / AFILIACIÓN ==================== -->
+    <section class="contact" id="formulario-afiliacion">
+        <div class="container">
+            <h2 class="section-title">Solicita tu afiliación</h2>
+            <form id="contactForm" action="https://formspree.io/f/TU-ID-AQUI" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Nombre completo *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Teléfono *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="business">Nombre del negocio *</label>
+                        <input type="text" id="business" name="business" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="package">Paquete de interés</label>
+                    <select id="package" name="package">
+                        <option value="Básico">Básico ($600)</option>
+                        <option value="Intermedio">Intermedio ($1,500)</option>
+                        <option value="Premier">Premier ($2,500)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje o duda (opcional)</label>
+                    <textarea id="message" name="message" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn-primary btn-submit">Enviar solicitud</button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info" id="footer-contacto">
+                    <p><strong>CANACO SERVYTUR Pachuca</strong></p>
+                    <p>Blvd. Valle de San Javier #100<br>Pachuca, Hidalgo</p>
+                    <p>📞 771 489 0730</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#servicios">Servicios</a>
+                    <a href="#paquetes">Paquetes</a>
+                    <a href="#noticias">Noticias</a>
+                </div>
+                <div class="footer-social">
+                    <a target="_blank" href="https://www.facebook.com/CamaraComercioPachuca"
+                        aria-label="Facebook">Facebook</a>
+                    <a target="_blank"
+                        href="https://www.instagram.com/canaco.pachuca.oficial/?utm_source=ig_web_button_share_sheet"
+                        aria-label="Instagram">Instagram</a>
+                    <a target="_blank" href="https://www.tiktok.com/@canaco.pachuca.oficial"
+                        aria-label="Tiktok">Tiktok</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 CANACO SERVYTUR Pachuca. Todos los derechos reservados.</p>
+                <p class="fraud-alert">⚠️ AVISO: No estamos en proceso de actualización de datos. Evita fraudes.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ==================== BOTÓN FLOTANTE PARA MÓVIL ==================== -->
+    <a href="#formulario-afiliacion" class="fab-mobile" id="fabMobile">
+        <span>📋</span> Afíliame ahora
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/noticias.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
